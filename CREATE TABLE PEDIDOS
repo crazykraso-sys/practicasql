@@ -1,0 +1,6 @@
+CREATE TABLE PRODUCTOS ( 
+    id_producto INT PRIMARY KEY IDENTITY(1,1), 
+    nombre NVARCHAR(100) NOT NULL,
+     precio DECIMAL(10, 2) NOT NULL 
+     ); 
+     GO 
